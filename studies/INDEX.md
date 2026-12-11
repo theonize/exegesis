@@ -22,3 +22,7 @@
 | content/Books/NT/MRK/03/MRK_03_13-19.md | ../currier/Studies/Nursing Home/Mark/Part8_handout.md | ../currier/Studies/Nursing Home/Mark/Part8_leader.md | 2026-12-03 |
 | content/Books/NT/MRK/03/MRK_03_20-30.md | ../currier/Studies/Nursing Home/Mark/Part8_handout.md | ../currier/Studies/Nursing Home/Mark/Part8_leader.md | 2026-12-03 |
 | content/Books/NT/MRK/03/MRK_03_31-35.md | ../currier/Studies/Nursing Home/Mark/Part8_handout.md | ../currier/Studies/Nursing Home/Mark/Part8_leader.md | 2026-12-03 |
+| content/Books/NT/MRK/04/MRK_04_1-20.md | ../currier/Studies/Nursing Home/Mark/Part9_handout.md | ../currier/Studies/Nursing Home/Mark/Part9_leader.md | 2026-12-11 |
+| content/Books/NT/MRK/04/MRK_04_21-25.md | ../currier/Studies/Nursing Home/Mark/Part9_handout.md | ../currier/Studies/Nursing Home/Mark/Part9_leader.md | 2026-12-11 |
+| content/Books/NT/MRK/04/MRK_04_26-34.md | ../currier/Studies/Nursing Home/Mark/Part9_handout.md | ../currier/Studies/Nursing Home/Mark/Part9_leader.md | 2026-12-11 |
+| content/Books/NT/MRK/04/MRK_04_35-41.md | ../currier/Studies/Nursing Home/Mark/Part9_handout.md | ../currier/Studies/Nursing Home/Mark/Part9_leader.md | 2026-12-11 |
